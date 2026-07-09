@@ -2,10 +2,6 @@
 
 # 🏠 House Price Prediction
 
-<p align="center">
-  <img src="images/project_banner.png" width="900" alt="House Price Prediction Banner">
-</p>
-
 **A modular Machine Learning project that predicts house prices from structural and location-based features using Linear Regression.**
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
